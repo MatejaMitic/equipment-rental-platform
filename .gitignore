@@ -1,0 +1,15 @@
+node_modules/
+.runtime/
+.cache/
+.env
+dist/
+playwright-report/
+test-results/
+local.properties
+*.apk
+.DS_Store
+.env.*
+!.env.example
+__pycache__/
+tmp/
+*.log
